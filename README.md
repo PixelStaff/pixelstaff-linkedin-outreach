@@ -9,7 +9,7 @@ A free agent skill from [PixelStaff](https://pixelstaff.ai/skills/linkedin-outre
 Claude Code:
 
 ```sh
-git clone https://github.com/adscrafted/pixelstaff-linkedin-outreach ~/.claude/skills/linkedin-outreach
+git clone https://github.com/PixelStaff/pixelstaff-linkedin-outreach ~/.claude/skills/linkedin-outreach
 ```
 
 Then ask your agent for the job, for example: "LinkedIn outreach (SDR)".
@@ -17,7 +17,7 @@ Then ask your agent for the job, for example: "LinkedIn outreach (SDR)".
 ## Or paste this into your agent
 
 ```text
-Install the PixelStaff "linkedin-outreach" skill: clone https://github.com/adscrafted/pixelstaff-linkedin-outreach into ~/.claude/skills/linkedin-outreach
+Install the PixelStaff "linkedin-outreach" skill: clone https://github.com/PixelStaff/pixelstaff-linkedin-outreach into ~/.claude/skills/linkedin-outreach
 (skip if it is already there).
 Then read its SKILL.md and run it for me. Ask me before any change that writes, sends or spends.
 ```
@@ -26,6 +26,6 @@ Then read its SKILL.md and run it for me. Ask me before any change that writes, 
 
 [`SKILL.md`](SKILL.md) is the whole skill in plain text. Edit it to fit how you work.
 
-More free skills: [pixelstaff-skills](https://github.com/adscrafted/pixelstaff-skills). Agent teams for every channel: [pixelstaff.ai](https://pixelstaff.ai/skills/linkedin-outreach/?utm_source=github&utm_medium=repo&utm_campaign=linkedin-outreach).
+More free skills: [pixelstaff-skills](https://github.com/PixelStaff/pixelstaff-skills). Agent teams for every channel: [pixelstaff.ai](https://pixelstaff.ai/skills/linkedin-outreach/?utm_source=github&utm_medium=repo&utm_campaign=linkedin-outreach).
 
 MIT license.
